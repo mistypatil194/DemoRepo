@@ -20,11 +20,11 @@ export class HomePage
         await expect(await this.page.locator("//a[text()='Logout']")).toBeVisible();
     }
 
-     async verifyLogout11() {
+     async verifyLogout111() {
         await expect(await this.page.locator("//a[text()='Logout']")).toBeVisible();
     }
 
-   async verifyLogout22() {
+   async verifyLogout222() {
         await expect(await this.page.locator("//a[text()='Logout']")).toBeVisible();
     }
 
